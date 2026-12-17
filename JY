@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Jarle's Minecraft Welt</title>
+<style>
+body { background-color: #1a1a1a; color: white; font-family: Arial; text-align: center; margin: 0; padding: 20px; }
+h1 { color: #44ff44; font-size: 50px; text-shadow: 3px 3px 0px black; }
+.box { background-color: #2b2b2b; border: 4px solid #44ff44; border-radius: 15px; padding: 20px; margin: 20px auto; max-width: 600px; }
+button { background-color: #44ff44; border: none; padding: 15px 30px; font-size: 20px; font-weight: bold; border-radius: 10px; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>⛏️ JARLE'S MINECRAFT WELT ⛏️</h1>
+<p>Willkommen auf meiner Seite!</p>
+<div class="box">
+<h2>❄️ Neues Update: 26.4 Deep Freeze</h2>
+<p>Neues Biom: Ice Caves</p>
+<p>Neuer Mob: Frostbite</p>
+<p>Neue Blöcke: Packeis-Ziegel, Schnee-Ziegel</p>
+</div>
+<div class="box">
+<h2>💎 Mein Lieblings-Item</h2>
+<p id="item">Klick auf den Button!</p>
+<button onclick="zufall()">Zufalls-Item</button>
+</div>
+<div class="box">
+<h2>Über mich</h2>
+<p>Hey, ich bin Jarle und ich spiele Minecraft!</p>
+<p>Mein Lieblings-Biom: Ice Caves</p>
+</div>
+<script>
+function zufall() {
+var items = ["Diamantschwert 💎", "Netherite-Rüstung 🔥", "Elytra 🪽", "Totem der Unsterblichkeit ✨", "Enderperle 🟣", "Diamant-Spitzhacke ⛏️"];
+var x = Math.floor(Math.random() * items.length);
+document.getElementById("item").innerHTML = items[x];
+}
+</script>
+</body>
+</html>
